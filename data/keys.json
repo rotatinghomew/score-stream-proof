@@ -1,0 +1,32 @@
+{
+  "application-admin": {
+    "crv": "Ed25519",
+    "x": "wxtvg7jh95sgYUNM8cbKTMYXf0MaYvHIsSYOtqlBIHU",
+    "kty": "OKP"
+  },
+  "receipt-end": {
+    "crv": "Ed25519",
+    "x": "vBL8tVQ78M2X566aqSwapzOHGscxCfgpwiEdZXS831o",
+    "kty": "OKP"
+  },
+  "cast-a-old": {
+    "crv": "Ed25519",
+    "x": "CgT-uIe_3UmDb_U5FJ-dSG1VO2ehaKy84nsVmtx-Sh0",
+    "kty": "OKP"
+  },
+  "cast-a-new": {
+    "crv": "Ed25519",
+    "x": "SOJPEWXsKBQ6MXoABanvPtlzpdxR6PVYnTKqxyhP56M",
+    "kty": "OKP"
+  },
+  "cast-b": {
+    "crv": "Ed25519",
+    "x": "F4Gey6rHXtULr4yoYxfVllcHVUm3TU5RrStUOazI8VY",
+    "kty": "OKP"
+  },
+  "scores-auth": {
+    "crv": "Ed25519",
+    "x": "3pltcNZGQ7P47kQNJESNoInLAQTTC-QNM-3KNCEj4SM",
+    "kty": "OKP"
+  }
+}

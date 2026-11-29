@@ -1,0 +1,176 @@
+{
+  "facts": {
+    "channels": [
+      [
+        "broadcast-a",
+        "a-one",
+        "relay-final"
+      ],
+      [
+        "broadcast-b",
+        "b-one",
+        "relay-final"
+      ],
+      [
+        "broadcast-a",
+        "a-other",
+        "sprint"
+      ]
+    ],
+    "external_routes": [
+      [
+        "https://feed.example.test/relay",
+        "http://scores.local:4900/api/relay",
+        "edge-one"
+      ],
+      [
+        "https://feed.example.test/sprint",
+        "http://scores.local:4900/api/sprint",
+        "edge-one"
+      ]
+    ],
+    "instances": [
+      [
+        "cast-a-old",
+        "broadcast-a",
+        "a-one",
+        0,
+        54
+      ],
+      [
+        "cast-a-new",
+        "broadcast-a",
+        "a-one",
+        54,
+        120
+      ],
+      [
+        "cast-b",
+        "broadcast-b",
+        "b-one",
+        0,
+        120
+      ]
+    ],
+    "score_rows": [
+      [
+        "relay-final",
+        "e-1",
+        21,
+        1
+      ],
+      [
+        "relay-final",
+        "e-2",
+        22,
+        2
+      ],
+      [
+        "relay-final",
+        "e-3",
+        23,
+        3
+      ],
+      [
+        "relay-final",
+        "e-4",
+        49,
+        4
+      ],
+      [
+        "sprint",
+        "e-8",
+        22,
+        1
+      ]
+    ],
+    "delivery": [
+      [
+        "relay-final",
+        "feed-a12",
+        "e-1",
+        "e-2"
+      ],
+      [
+        "relay-final",
+        "feed-a34",
+        "e-3",
+        "e-4"
+      ]
+    ]
+  },
+  "observations": [
+    {
+      "arrived_at": 39,
+      "issuer": "application-admin",
+      "kind": "instance-registered",
+      "id": "app-1",
+      "claims": {
+        "instance": "cast-a-old",
+        "channel": "a-one"
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6ImFwcGxpY2F0aW9uLWFkbWluIn0.eyJpc3MiOiJhcHBsaWNhdGlvbi1hZG1pbiIsInJlZiI6ImFwcC0xIiwia2luZCI6Imluc3RhbmNlLXJlZ2lzdGVyZWQiLCJpbnN0YW5jZSI6ImNhc3QtYS1vbGQiLCJjaGFubmVsIjoiYS1vbmUifQ.TLXXBDK--a0zIZBi4KSw2OPZgl8hstQPUjYJ8RSXmJosb7Zrb-ekyOdmHZp6YPF578T1ceYjvoTlnjItwlJGBA"
+    },
+    {
+      "arrived_at": 43,
+      "issuer": "receipt-end",
+      "kind": "read-request",
+      "id": "read-1",
+      "claims": {
+        "instance": "cast-a-old",
+        "channel": "a-one",
+        "page": "feed-a12"
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6InJlY2VpcHQtZW5kIn0.eyJpc3MiOiJyZWNlaXB0LWVuZCIsInJlZiI6InJlYWQtMSIsImtpbmQiOiJyZWFkLXJlcXVlc3QiLCJpbnN0YW5jZSI6ImNhc3QtYS1vbGQiLCJjaGFubmVsIjoiYS1vbmUiLCJwYWdlIjoiZmVlZC1hMTIifQ._lhi07Mok3j5aqYNjlC_NIo1c-sVy30OewrB4tLkzo_8Zg6MgUTpUvjSzJWn5OZbDEK3Egkh-ZrohnNgSye6DQ"
+    },
+    {
+      "arrived_at": 49,
+      "issuer": "receipt-end",
+      "kind": "read-request",
+      "id": "read-2",
+      "claims": {
+        "instance": "cast-a-old",
+        "channel": "a-one",
+        "page": "feed-a34"
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6InJlY2VpcHQtZW5kIn0.eyJpc3MiOiJyZWNlaXB0LWVuZCIsInJlZiI6InJlYWQtMiIsImtpbmQiOiJyZWFkLXJlcXVlc3QiLCJpbnN0YW5jZSI6ImNhc3QtYS1vbGQiLCJjaGFubmVsIjoiYS1vbmUiLCJwYWdlIjoiZmVlZC1hMzQifQ.V_-fnqK_EkKPjzx9JmpWLS6iGPxnPBplL2oIjBp4yDXT2ioCKBn3ICJPsB5WDWXs4hoaBp5aeu_iDd8woE-VCQ"
+    },
+    {
+      "arrived_at": 54,
+      "issuer": "application-admin",
+      "kind": "instance-transfer",
+      "id": "rotate-a",
+      "claims": {
+        "previous": "cast-a-old",
+        "replacement": "cast-a-new",
+        "channel": "a-one"
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6ImFwcGxpY2F0aW9uLWFkbWluIn0.eyJpc3MiOiJhcHBsaWNhdGlvbi1hZG1pbiIsInJlZiI6InJvdGF0ZS1hIiwia2luZCI6Imluc3RhbmNlLXRyYW5zZmVyIiwicHJldmlvdXMiOiJjYXN0LWEtb2xkIiwicmVwbGFjZW1lbnQiOiJjYXN0LWEtbmV3IiwiY2hhbm5lbCI6ImEtb25lIn0.G3sgRb_AMNSfCRXpANhktR7q8QEr1LHcUWoPjfhWwoRpRKgAJvI6W265QjjcCYLD8LOpiyFl0JMPmT6XNFOHAg"
+    },
+    {
+      "arrived_at": 56,
+      "issuer": "receipt-end",
+      "kind": "read-request",
+      "id": "read-3",
+      "claims": {
+        "instance": "cast-a-new",
+        "channel": "a-one",
+        "page": "feed-a34"
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6InJlY2VpcHQtZW5kIn0.eyJpc3MiOiJyZWNlaXB0LWVuZCIsInJlZiI6InJlYWQtMyIsImtpbmQiOiJyZWFkLXJlcXVlc3QiLCJpbnN0YW5jZSI6ImNhc3QtYS1uZXciLCJjaGFubmVsIjoiYS1vbmUiLCJwYWdlIjoiZmVlZC1hMzQifQ.iJCaJyIjlZLpvb4s697pmASixhzb27KdM0niVOMN93NECcHWbtINcjHRRCBNgxafweSKZW2Je_8he7ZP2dsvDQ"
+    },
+    {
+      "arrived_at": 57,
+      "issuer": "receipt-end",
+      "kind": "page-receipt",
+      "id": "ok-2",
+      "claims": {
+        "request": "read-2",
+        "page": "feed-a34",
+        "accepted_at": 51,
+        "channel": "a-one"
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6InJlY2VpcHQtZW5kIn0.eyJpc3MiOiJyZWNlaXB0LWVuZCIsInJlZiI6Im9rLTIiLCJraW5kIjoicGFnZS1yZWNlaXB0IiwicmVxdWVzdCI6InJlYWQtMiIsInBhZ2UiOiJmZWVkLWEzNCIsImFjY2VwdGVkX2F0Ijo1MSwiY2hhbm5lbCI6ImEtb25lIn0.x63cQV-pBAoIFRlMCYShmSqXMN-MB6KNLfSxbFD3lnfSepEgrLDHsEQjuYRl06FJ_nJXYVAip_ZjjcOI30L0AA"
+    }
+  ]
+}
